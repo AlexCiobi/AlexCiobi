@@ -1,0 +1,25 @@
+# Alexandru Ciobanu
+
+Founder of **[Receptio](https://receptio.ro)**, an AI automation agency from Bucharest. I build products that run in the real world: voice agents that answer phones, WhatsApp bots that take bookings, and hardware with AI inside.
+
+## Highlights
+
+| | |
+|---|---|
+| 🥇 **1st place, HSIC 2026 final** | **[Lerna](https://github.com/AlexCiobi/lerna-terminal)**, an AI study terminal for students: ESP32 firmware, local LLM on our own GPU, 3D-printed case. Built and demoed live as a team. |
+| 🏁 **Finalists, Start Your StartUP 2026** | Politehnica University of Bucharest. |
+| 📞 **[Receptio](https://receptio.ro)** | AI receptionist for clinics and small businesses: answers calls 24/7, books appointments, confirms them on WhatsApp. Live with real phone lines. |
+| 🏠 **[CăminUP](https://caminup.vercel.app)** | Built in one day at the SYSUP 2026 hackathon. |
+
+## What I work with
+
+- **Voice and chat agents:** Vapi, LiveKit, Twilio, WhatsApp Cloud API, Claude, local LLMs (Ollama on an RTX 3090)
+- **Web:** Next.js, React, FastAPI, Supabase, Vercel
+- **Hardware:** ESP32, Arduino, sensors and audio, CAD in code (CadQuery), 3D printing
+- **Video:** automated video pipelines with Remotion and ffmpeg
+
+## Projects on this profile
+
+- [lerna-terminal](https://github.com/AlexCiobi/lerna-terminal): the HSIC 2026 winner, with real photos and videos of the device
+- [hotel-aaichyaa-gavat](https://github.com/AlexCiobi/hotel-aaichyaa-gavat) and [hotel-aaichyaa-gavat-staff](https://github.com/AlexCiobi/hotel-aaichyaa-gavat-staff): restaurant website with ordering and reservations, plus the waiter/kitchen staff app, built for a client
+- [whatsapp-dental-automation](https://github.com/AlexCiobi/whatsapp-dental-automation): WhatsApp automation for dental clinics, the first step towards Receptio
