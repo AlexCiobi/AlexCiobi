@@ -2,11 +2,14 @@
 
 Founder of **[Receptio](https://receptio.ro)**, an AI automation agency from Bucharest. I build products that run in the real world: voice agents that answer phones, WhatsApp bots that take bookings, and hardware with AI inside.
 
+> 🏆 **Grand Prize winners, HSIC 2026: 1st place out of 449 teams** with [Lerna](https://github.com/AlexCiobi/lerna-terminal).  
+> 🏁 **Finalists, Start Your StartUP 2026** at Politehnica University of Bucharest with [CăminUP](https://caminup.vercel.app).
+
 ## Highlights
 
 | | |
 |---|---|
-| 🥇 **1st place, HSIC 2026 final** | **[Lerna](https://github.com/AlexCiobi/lerna-terminal)**, an AI study terminal for students: ESP32 firmware, local LLM on our own GPU, 3D-printed case. Built and demoed live as a team. |
+| 🏆 **Grand Prize, HSIC 2026 (1st of 449 teams)** | **[Lerna](https://github.com/AlexCiobi/lerna-terminal)**, an AI study terminal for students: ESP32 firmware, local LLM on our own GPU, 3D-printed case. We built the whole device ourselves and won the national final with a live demo on the real hardware. |
 | 🏁 **Finalists, Start Your StartUP 2026** | **[CăminUP](https://caminup.vercel.app)** ([code](https://github.com/AlexCiobi/caminup)), Politehnica University of Bucharest: campaign app for the new Politehnica student dorm, built in one day with financial simulator, 3D and Remotion. |
 | 📞 **[Receptio](https://receptio.ro)** | AI receptionist for clinics and small businesses: answers calls 24/7, books appointments, confirms them on WhatsApp. Live with real phone lines. |
 
